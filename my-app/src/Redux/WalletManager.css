@@ -1,0 +1,76 @@
+/* src/components/WalletManager.
+css */
+.wallet-container {
+max-width: 500px;
+margin: 0 auto;
+padding: 20px;
+border-radius: 10px;
+background-color: #f8f9fa;
+box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.balance-display {
+text-align: center;
+margin-bottom: 30px;
+}
+.balance-amount {
+font-size: 42px;
+font-weight: bold;
+color: #2c3e50;
+margin: 10px 0;
+}
+.error-message {
+background-color: #ffebee;
+color: #d32f2f;
+padding: 10px;
+margin-bottom: 20px;
+border-radius: 4px;
+text-align: center;
+font-weight: 500;
+}
+.transaction-form {
+display: flex;
+flex-direction: column;
+gap: 15px;
+}
+.amount-input {
+padding: 12px;
+border: 1px solid #ddd;
+border-radius: 4px;
+font-size: 16px;
+}
+.button-group {
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 10px;
+}
+.deposit-btn, .withdraw-btn, .reset-btn {
+padding: 12px;
+border: none;
+border-radius: 4px;
+font-size: 16px;
+font-weight: 500;
+cursor: pointer;
+transition: all 0.2s;
+}
+.deposit-btn {
+background-color: #4caf50;
+color: white;
+grid-column: 1;
+}
+.withdraw-btn {
+background-color: #f44336;
+color: white;
+grid-column: 2;
+}
+.reset-btn {
+background-color: #607d8b;
+color: white;
+grid-column: span 2;
+margin-top: 5px;
+}
+.deposit-btn:hover, .withdraw-btn:hover, 
+
+.reset-btn:hover {
+filter: brightness(1.1);
+transform: translateY(-2px);
+}

@@ -1,0 +1,64 @@
+/* FocusInput.css */
+.FocusInput {
+max-width: 500px;
+margin: 50px auto;
+padding: 30px;
+background-color: white;
+border-radius: 10px;
+box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+text-align: center;
+}
+h1 {
+color: #2c3e50;
+margin-bottom: 25px;
+}
+.input-container {
+margin-bottom: 25px;
+}
+.focus-input {
+width: 100%;
+padding: 12px 15px;
+border: 2px solid #ddd;
+border-radius: 5px;
+font-size: 16px;
+outline: none;
+transition: border-color 0.3s;
+}
+.focus-input:focus {
+border-color: #3498db;
+box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.2);
+}
+.button-container {
+display: flex;
+gap: 15px;
+justify-content: center;
+}
+.focus-button, .clear-button {
+padding: 12px 20px;
+border: none;
+border-radius: 5px;
+font-size: 16px;
+font-weight: 600;
+cursor: pointer;
+transition: background-color 0.3s, transform 0.2s;
+}
+.focus-button {
+background-color: #3498db;
+color: white;
+}
+.clear-button {
+background-color: #e74c3c;
+color: white;
+}
+.focus-button:hover, .clear-button:hover {
+transform: translateY(-2px);
+}
+.focus-button:hover {
+background-color: #2980b9;
+}
+.clear-button:hover {
+background-color: #c0392b;
+}
+.focus-button:active, .clear-button:active {
+transform: translateY(0);
+}
